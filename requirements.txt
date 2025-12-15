@@ -1,0 +1,8 @@
+python-chess
+requests
+berserk
+ndjson
+deprecated
+ipython
+
+
